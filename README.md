@@ -1,10 +1,8 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Melissa J Killen
 =========================================================================================================================================
 
-Entry Level - Software Engineer
+Software Developer
 -------------------------------
-
-Student at FES focusing on becoming a Entry Level - Software Engineer
 
 * 🌍  I'm based in Mesa, AZ
 * ✉️  You can contact me at [adidasgrl32@gmail.com](mailto:adidasgrl32@gmail.com)
